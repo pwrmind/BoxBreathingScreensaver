@@ -1,14 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.IO;
-using System.Runtime.InteropServices;
-using System.Windows;
-using System.Windows.Controls;
-using System.Windows.Input;
-using System.Windows.Interop;
-using System.Windows.Media;
-using System.Windows.Media.Media3D;
-using System.Windows.Threading;
+﻿using System.Runtime.InteropServices;
 
 namespace BoxBreathingVoxelScreensaver
 {
